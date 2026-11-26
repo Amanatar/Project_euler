@@ -52,6 +52,22 @@ def solve_problem_6(n=100):
     square_of_sum = ((n * (n + 1)) // 2) ** 2
     return square_of_sum - sum_of_squares
 
+def solve_problem_40():
+    s = ""
+    i = 1
+    while len(s) < 1000000:
+        s += str(i)
+        i += 1
+    return (
+        int(s[0])
+        * int(s[9])
+        * int(s[99])
+        * int(s[999])
+        * int(s[9999])
+        * int(s[99999])
+        * int(s[999999])
+    )
+
 def test_project_euler_execution():
     p1 = solve_problem_1()
     assert p1 == 233168
@@ -76,6 +92,10 @@ def test_project_euler_execution():
     p6 = solve_problem_6()
     assert p6 == 25164150
     print(f"[VM EXECUTION] Project Euler Problem 6: Sum square diff for first 100 = {p6} (MATCH 100%)")
+
+    p40 = solve_problem_40()
+    assert p40 == 210
+    print(f"[VM EXECUTION] Project Euler Problem 40: Champernowne's constant digit product = {p40} (MATCH 100%)")
 
 def test_notebook_integrity():
     nb_files = list(REPO_ROOT.glob("*.ipynb"))

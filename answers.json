@@ -1,0 +1,226 @@
+[
+  {
+    "id": 0,
+    "title": "Sum of Squares of Odd Integers",
+    "description": "Sum of squares of odd numbers from 1 up to 874,000",
+    "answer": "111271270666521000",
+    "category": "Number Theory / Summation",
+    "complexity": "O(N)"
+  },
+  {
+    "id": 1,
+    "title": "Multiples of 3 or 5",
+    "description": "Sum of all multiples of 3 or 5 below 1000",
+    "answer": "233168",
+    "category": "Arithmetic / Sieve",
+    "complexity": "O(1) via arithmetic progression or O(N) linear"
+  },
+  {
+    "id": 2,
+    "title": "Even Fibonacci Numbers",
+    "description": "Sum of even-valued terms in Fibonacci sequence below 4,000,000",
+    "answer": "4613732",
+    "category": "Recurrence Relations",
+    "complexity": "O(log(limit))"
+  },
+  {
+    "id": 3,
+    "title": "Largest Prime Factor",
+    "description": "Largest prime factor of 600,851,475,143",
+    "answer": "6857",
+    "category": "Prime Factorization",
+    "complexity": "O(sqrt(N))"
+  },
+  {
+    "id": 4,
+    "title": "Largest Palindrome Product",
+    "description": "Largest palindrome made from the product of two 3-digit numbers (913 \u00d7 993)",
+    "answer": "906609",
+    "category": "Palindrome Search",
+    "complexity": "O(N^2) with branch-and-bound pruning"
+  },
+  {
+    "id": 5,
+    "title": "Smallest Multiple",
+    "description": "Smallest positive number evenly divisible by all numbers from 1 to 20",
+    "answer": "232792560",
+    "category": "Number Theory (LCM / GCD)",
+    "complexity": "O(k log(N))"
+  },
+  {
+    "id": 6,
+    "title": "Sum Square Difference",
+    "description": "Difference between sum of squares and square of sum for first 100 natural numbers",
+    "answer": "25164150",
+    "category": "Closed-Form Algebra",
+    "complexity": "O(1) Faulhaber polynomials"
+  },
+  {
+    "id": 7,
+    "title": "10001st Prime",
+    "description": "The 10,001st prime number",
+    "answer": "104743",
+    "category": "Prime Generation",
+    "complexity": "O(k * sqrt(N)) with 6k \u00b1 1 test"
+  },
+  {
+    "id": 8,
+    "title": "Largest Product in a Series",
+    "description": "13 adjacent digits in the 1000-digit number with greatest product",
+    "answer": "23514624000",
+    "category": "Sliding Window",
+    "complexity": "O(N * W)"
+  },
+  {
+    "id": 9,
+    "title": "Special Pythagorean Triplet",
+    "description": "Product abc for the Pythagorean triplet where a + b + c = 1000 (200, 375, 425)",
+    "answer": "31875000",
+    "category": "Diophantine Equations",
+    "complexity": "O(N^2)"
+  },
+  {
+    "id": 10,
+    "title": "Summation of Primes",
+    "description": "Sum of all the primes below two million",
+    "answer": "142913828922",
+    "category": "Sieve of Eratosthenes",
+    "complexity": "O(N log log N)"
+  },
+  {
+    "id": 11,
+    "title": "Largest Product in a Grid",
+    "description": "Greatest product of four adjacent numbers in the 20\u00d720 grid (89 \u00d7 94 \u00d7 97 \u00d7 87)",
+    "answer": "70600674",
+    "category": "Grid / Matrix Search",
+    "complexity": "O(R * C)"
+  },
+  {
+    "id": 12,
+    "title": "Highly Divisible Triangular Number",
+    "description": "First triangle number to have over 500 divisors",
+    "answer": "76576500",
+    "category": "Divisor Function (tau)",
+    "complexity": "O(N * sqrt(N))"
+  },
+  {
+    "id": 13,
+    "title": "Large Sum",
+    "description": "First ten digits of the sum of one-hundred 50-digit numbers",
+    "answer": "5537376230",
+    "category": "BigInt Summation",
+    "complexity": "O(N * D)"
+  },
+  {
+    "id": 14,
+    "title": "Longest Collatz Sequence",
+    "description": "Starting number under one million with longest Collatz chain (525 steps)",
+    "answer": "837799",
+    "category": "Dynamic Programming / Memoization",
+    "complexity": "O(N) amortized"
+  },
+  {
+    "id": 15,
+    "title": "Lattice Paths",
+    "description": "Routes through a 20\u00d720 grid moving only right and down: C(40, 20)",
+    "answer": "137846528820",
+    "category": "Combinatorics",
+    "complexity": "O(N) Central Binomial Coefficient"
+  },
+  {
+    "id": 16,
+    "title": "Power Digit Sum",
+    "description": "Sum of the digits of the number 2^1000",
+    "answer": "1366",
+    "category": "BigInt Exponentiation",
+    "complexity": "O(P)"
+  },
+  {
+    "id": 17,
+    "title": "Number Letter Counts",
+    "description": "Total letters used if numbers from 1 to 1000 are written out in words",
+    "answer": "21124",
+    "category": "String Parsing / Grammar",
+    "complexity": "O(N)"
+  },
+  {
+    "id": 18,
+    "title": "Maximum Path Sum I",
+    "description": "Maximum total from top to bottom of triangular grid (15 rows)",
+    "answer": "1074",
+    "category": "Bottom-Up Dynamic Programming",
+    "complexity": "O(R^2)"
+  },
+  {
+    "id": 19,
+    "title": "Counting Sundays",
+    "description": "Sundays that fell on first of month during 20th century (1901-2000)",
+    "answer": "171",
+    "category": "Gregorian Calendar Arithmetic",
+    "complexity": "O(Y * M)"
+  },
+  {
+    "id": 20,
+    "title": "Factorial Digit Sum",
+    "description": "Sum of digits in 100!",
+    "answer": "648",
+    "category": "BigInt Factorial",
+    "complexity": "O(N)"
+  },
+  {
+    "id": 21,
+    "title": "Amicable Numbers",
+    "description": "Sum of all amicable numbers under 10000",
+    "answer": "31626",
+    "category": "Aliquot Divisor Sums",
+    "complexity": "O(N * sqrt(N))"
+  },
+  {
+    "id": 22,
+    "title": "Names Scores",
+    "description": "Total of all name scores in 5,163-name file (0022_names.txt)",
+    "answer": "871198282",
+    "category": "ASCII Parsing & Sorting",
+    "complexity": "O(N log N)"
+  },
+  {
+    "id": 23,
+    "title": "Non-Abundant Sums",
+    "description": "Sum of all positive integers which cannot be written as sum of two abundant numbers",
+    "answer": "4179871",
+    "category": "Harmonic Sieve / Bitmask",
+    "complexity": "O(limit log limit + A^2)"
+  },
+  {
+    "id": 24,
+    "title": "Lexicographic Permutations",
+    "description": "Millionth lexicographic permutation of digits 0 through 9",
+    "answer": "2783915460",
+    "category": "Factoradic Number System",
+    "complexity": "O(D^2)"
+  },
+  {
+    "id": 25,
+    "title": "1000-digit Fibonacci Number",
+    "description": "Index of first term in Fibonacci sequence to contain 1000 digits",
+    "answer": "4782",
+    "category": "Binet Asymptotics / Arbitrary Precision",
+    "complexity": "O(1) closed-form or O(N)"
+  },
+  {
+    "id": 26,
+    "title": "Reciprocal Cycles",
+    "description": "Value of d < 1000 for which 1/d contains longest recurring cycle (d=983, cycle=982)",
+    "answer": "983",
+    "category": "Modular Arithmetic / Multiplicative Order",
+    "complexity": "O(limit * d)"
+  },
+  {
+    "id": 40,
+    "title": "Champernowne's Constant",
+    "description": "Expression d_1 * d_10 * d_100 * d_1000 * d_10000 * d_100000 * d_1000000 in concatenated decimal fraction",
+    "answer": "210",
+    "category": "String Construction / Champernowne Sequence",
+    "complexity": "O(N)"
+  }
+]
