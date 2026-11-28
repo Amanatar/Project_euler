@@ -478,6 +478,17 @@ def solve_problem_26():
             ans = d
     return ans
 
+def solve_problem_30():
+    # Digit Fifth Powers
+    total_sum = 0
+    for i in range(2, 1000000):
+        digit_sum = 0
+        for digit in str(i):
+            digit_sum += int(digit) ** 5
+        if digit_sum == i:
+            total_sum += i
+    return total_sum
+
 def solve_problem_40():
     # Champernowne's Constant
     s = ""
@@ -524,6 +535,7 @@ PROBLEMS = [
     (24, "Lexicographic Permutations", solve_problem_24, 2783915460),
     (25, "1000-digit Fibonacci Number", solve_problem_25, 4782),
     (26, "Reciprocal Cycles", solve_problem_26, 983),
+    (30, "Digit Fifth Powers", solve_problem_30, 443839),
     (40, "Champernowne's Constant", solve_problem_40, 210),
 ]
 

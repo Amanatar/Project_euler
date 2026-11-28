@@ -15,7 +15,7 @@ Computational number theory, prime factorization routines, modular arithmetic, d
 
 - **Prime Sieve Algorithms & Factorization:** Sieve of Eratosthenes, largest prime factors (Problem 3), 10001st prime generation (Problem 7), summation of primes (Problem 10).
 - **Combinatorics & Lattice Paths:** Catalan/binomial path calculations (Problem 15), factorials and digit sum arithmetic (Problem 20).
-- **Number Theory & Modular Arithmetic:** Fibonacci sequences (Problem 2), smallest multiple / LCM (Problem 5), Pythagorean triplets (Problem 9), amicable numbers (Problem 21), reciprocal cycles (Problem 26), Champernowne's constant digit extraction (Problem 40).
+- **Number Theory & Modular Arithmetic:** Fibonacci sequences (Problem 2), smallest multiple / LCM (Problem 5), Pythagorean triplets (Problem 9), amicable numbers (Problem 21), reciprocal cycles (Problem 26), digit fifth powers (Problem 30), Champernowne's constant digit extraction (Problem 40).
 - **Dynamic Programming:** Maximum path sum through triangular numeric grids (Problem 18).
 
 ## Repository Structure
@@ -23,6 +23,7 @@ Computational number theory, prime factorization routines, modular arithmetic, d
 ```
 Project_euler/
 ├── "problem 0- 26.ipynb"  # Sequential vectorized & iterative algorithmic solutions
+├── problem_30.py          # Problem 30: Digit Fifth Powers solution
 ├── problem_40.py          # Problem 40: Champernowne's Constant solution
 ├── solve_all.py           # Verification runner for all problems
 ├── ANSWERS.md             # Complete master answers ledger & derivations
@@ -38,6 +39,7 @@ python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook "problem 0- 26.ipynb"
+python problem_30.py
 python problem_40.py
 python solve_all.py
 ```

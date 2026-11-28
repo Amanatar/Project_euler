@@ -52,6 +52,16 @@ def solve_problem_6(n=100):
     square_of_sum = ((n * (n + 1)) // 2) ** 2
     return square_of_sum - sum_of_squares
 
+def solve_problem_30():
+    total_sum = 0
+    for i in range(2, 1000000):
+        digit_sum = 0
+        for digit in str(i):
+            digit_sum += int(digit) ** 5
+        if digit_sum == i:
+            total_sum += i
+    return total_sum
+
 def solve_problem_40():
     s = ""
     i = 1
@@ -92,6 +102,10 @@ def test_project_euler_execution():
     p6 = solve_problem_6()
     assert p6 == 25164150
     print(f"[VM EXECUTION] Project Euler Problem 6: Sum square diff for first 100 = {p6} (MATCH 100%)")
+
+    p30 = solve_problem_30()
+    assert p30 == 443839
+    print(f"[VM EXECUTION] Project Euler Problem 30: Digit fifth powers sum = {p30} (MATCH 100%)")
 
     p40 = solve_problem_40()
     assert p40 == 210

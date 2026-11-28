@@ -216,6 +216,14 @@
     "complexity": "O(limit * d)"
   },
   {
+    "id": 30,
+    "title": "Digit Fifth Powers",
+    "description": "Sum of all numbers that can be written as the sum of fifth powers of their digits",
+    "answer": "443839",
+    "category": "Digit Manipulation / Brute Force Search",
+    "complexity": "O(N * D)"
+  },
+  {
     "id": 40,
     "title": "Champernowne's Constant",
     "description": "Expression d_1 * d_10 * d_100 * d_1000 * d_10000 * d_100000 * d_1000000 in concatenated decimal fraction",
