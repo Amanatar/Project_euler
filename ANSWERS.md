@@ -40,6 +40,7 @@ This repository contains algorithmic solutions to Project Euler problems impleme
 | **25** | 1000-digit Fibonacci Number | Binet Asymptotics / Arbitrary Precision | `O(1) closed-form or O(N)` | **`4782`** |
 | **26** | Reciprocal Cycles | Modular Arithmetic / Multiplicative Order | `O(limit * d)` | **`983`** |
 | **30** | Digit Fifth Powers | Digit Manipulation / Brute Force Search | `O(N * D)` | **`443839`** |
+| **35** | Circular Primes | Prime Sieve / Digit Rotations | `O(N log log N)` | **`55`** |
 | **40** | Champernowne's Constant | String Construction / Champernowne Sequence | `O(N)` | **`210`** |
 
 ---
@@ -158,6 +159,10 @@ This repository contains algorithmic solutions to Project Euler problems impleme
 - **Goal:** Find the sum of all numbers that can be written as the sum of fifth powers of their digits (excluding 1).
 - **Numbers Found:** `4150, 4151, 54748, 92727, 93084, 194979` (6 numbers)
 - **Answer:** **`443839`**
+
+### Problem 35: Circular Primes
+- **Goal:** Find how many circular primes exist below one million (all digit rotations are themselves prime).
+- **Answer:** **`55`**
 
 ### Problem 40: Champernowne's Constant
 - **Goal:** If $d_n$ represents the $n$-th digit of the fractional part of Champernowne's constant $0.12345678910111213\dots$, find the product $d_1 \times d_{10} \times d_{100} \times d_{1000} \times d_{10000} \times d_{100000} \times d_{1000000}$.

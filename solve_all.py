@@ -489,6 +489,23 @@ def solve_problem_30():
             total_sum += i
     return total_sum
 
+def solve_problem_35():
+    # Circular Primes below 1,000,000
+    limit = 1_000_000
+    sieve = bytearray([1]) * limit
+    sieve[0:2] = b"\x00\x00"
+    for p in range(2, int(limit**0.5) + 1):
+        if sieve[p]:
+            sieve[p * p : limit : p] = b"\x00" * ((limit - 1 - p * p) // p + 1)
+
+    count = 0
+    for n in range(2, limit):
+        if sieve[n]:
+            s = str(n)
+            if all(sieve[int(s[k:] + s[:k])] for k in range(len(s))):
+                count += 1
+    return count
+
 def solve_problem_40():
     # Champernowne's Constant
     s = ""
@@ -536,6 +553,7 @@ PROBLEMS = [
     (25, "1000-digit Fibonacci Number", solve_problem_25, 4782),
     (26, "Reciprocal Cycles", solve_problem_26, 983),
     (30, "Digit Fifth Powers", solve_problem_30, 443839),
+    (35, "Circular Primes", solve_problem_35, 55),
     (40, "Champernowne's Constant", solve_problem_40, 210),
 ]
 

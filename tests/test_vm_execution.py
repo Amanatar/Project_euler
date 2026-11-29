@@ -62,6 +62,22 @@ def solve_problem_30():
             total_sum += i
     return total_sum
 
+def solve_problem_35():
+    limit = 1_000_000
+    sieve = bytearray([1]) * limit
+    sieve[0:2] = b"\x00\x00"
+    for p in range(2, int(limit**0.5) + 1):
+        if sieve[p]:
+            sieve[p * p : limit : p] = b"\x00" * ((limit - 1 - p * p) // p + 1)
+
+    count = 0
+    for n in range(2, limit):
+        if sieve[n]:
+            s = str(n)
+            if all(sieve[int(s[k:] + s[:k])] for k in range(len(s))):
+                count += 1
+    return count
+
 def solve_problem_40():
     s = ""
     i = 1
@@ -106,6 +122,10 @@ def test_project_euler_execution():
     p30 = solve_problem_30()
     assert p30 == 443839
     print(f"[VM EXECUTION] Project Euler Problem 30: Digit fifth powers sum = {p30} (MATCH 100%)")
+
+    p35 = solve_problem_35()
+    assert p35 == 55
+    print(f"[VM EXECUTION] Project Euler Problem 35: Circular primes below 1,000,000 = {p35} (MATCH 100%)")
 
     p40 = solve_problem_40()
     assert p40 == 210
