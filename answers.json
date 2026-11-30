@@ -224,6 +224,14 @@
     "complexity": "O(N * D)"
   },
   {
+    "id": 31,
+    "title": "Coin Sums",
+    "description": "Number of different ways £2 (200p) can be made using any number of UK coins",
+    "answer": "73682",
+    "category": "Dynamic Programming / Unbounded Knapsack",
+    "complexity": "O(C * T)"
+  },
+  {
     "id": 35,
     "title": "Circular Primes",
     "description": "Count of circular primes below one million where all digit rotations are prime",

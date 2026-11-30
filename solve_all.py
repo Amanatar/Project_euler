@@ -489,6 +489,17 @@ def solve_problem_30():
             total_sum += i
     return total_sum
 
+def solve_problem_31():
+    # Coin Sums (200p using UK coins)
+    coins = [1, 2, 5, 10, 20, 50, 100, 200]
+    target = 200
+    ways = [0] * (target + 1)
+    ways[0] = 1
+    for c in coins:
+        for i in range(c, target + 1):
+            ways[i] += ways[i - c]
+    return ways[target]
+
 def solve_problem_35():
     # Circular Primes below 1,000,000
     limit = 1_000_000
@@ -553,6 +564,7 @@ PROBLEMS = [
     (25, "1000-digit Fibonacci Number", solve_problem_25, 4782),
     (26, "Reciprocal Cycles", solve_problem_26, 983),
     (30, "Digit Fifth Powers", solve_problem_30, 443839),
+    (31, "Coin Sums", solve_problem_31, 73682),
     (35, "Circular Primes", solve_problem_35, 55),
     (40, "Champernowne's Constant", solve_problem_40, 210),
 ]

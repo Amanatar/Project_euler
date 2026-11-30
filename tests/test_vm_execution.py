@@ -62,6 +62,16 @@ def solve_problem_30():
             total_sum += i
     return total_sum
 
+def solve_problem_31():
+    coins = [1, 2, 5, 10, 20, 50, 100, 200]
+    target = 200
+    ways = [0] * (target + 1)
+    ways[0] = 1
+    for c in coins:
+        for i in range(c, target + 1):
+            ways[i] += ways[i - c]
+    return ways[target]
+
 def solve_problem_35():
     limit = 1_000_000
     sieve = bytearray([1]) * limit
@@ -122,6 +132,10 @@ def test_project_euler_execution():
     p30 = solve_problem_30()
     assert p30 == 443839
     print(f"[VM EXECUTION] Project Euler Problem 30: Digit fifth powers sum = {p30} (MATCH 100%)")
+
+    p31 = solve_problem_31()
+    assert p31 == 73682
+    print(f"[VM EXECUTION] Project Euler Problem 31: Coin sums for 200p = {p31} (MATCH 100%)")
 
     p35 = solve_problem_35()
     assert p35 == 55
